@@ -1,0 +1,1 @@
+# wazuh-cloud-security-monitoring
